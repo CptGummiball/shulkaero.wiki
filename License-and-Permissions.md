@@ -2,8 +2,7 @@
 
 Shulkaero is proprietary from version 1.1.1 on, © 2026 CptGummiball. The full text is in
 [LICENSE](https://github.com/CptGummiball/Shulkaero/blob/main/LICENSE) and inside every
-jar (`META-INF/LICENSE`). Versions 1.0.0 and 1.1.0 were published under MIT and remain
-MIT.
+jar (`META-INF/LICENSE`).
 
 ## You may, without asking
 
